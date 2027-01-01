@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap"
+    rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <title>Guillermo Mendoza — Desarrollador web full stack con IA</title>
+  <meta name="description"
+    content="Desarrollo web full stack con IA, análisis de sistemas y redes Windows. Soluciones sobrias y funcionales." />
+</head>
+
+<body>
+  <!-- Contenedor principal -->
+  <div class="min-h-screen bg-background text-foreground">
+
+    <!-- Saltar al contenido -->
+    <a href="#contenido"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-background focus:p-4 focus:text-foreground focus:outline-2 focus:outline-ring">Saltar
+      al contenido</a>
+
+    <!-- Sidebar desktop -->
+    <aside
+      class="fixed inset-y-0 left-0 z-20 hidden w-72 flex-col justify-between border-r border-border px-8 py-10 lg:flex">
+      <!-- Logo y navegación -->
+      <div>
+        <span class="font-display text-3xl font-semibold">G. Mendoza</span>
+        <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
+          Programador web
+        </p>
+        <p class="text-sm leading-relaxed text-muted-foreground">
+          Full stack con IA
+        </p>
+        <!-- Navegación principal -->
+        <nav aria-label="Navegación principal" class="mt-12 flex flex-col">
+          <a href="#inicio" aria-current="location"
+            class="flex items-baseline gap-3 py-1.5 text-sm transition-colors text-foreground"><span
+              class="w-6 text-md tabular-nums text-muted-foreground">01</span>Inicio</a>
+          <a href="#areas"
+            class="flex items-baseline gap-3 py-1.5 text-sm transition-colors text-muted-foreground hover:text-foreground"><span
+              class="w-6 text-md tabular-nums text-muted-foreground">02</span>Áreas</a>
+          <a href="#proyectos"
+            class="flex items-baseline gap-3 py-1.5 text-sm transition-colors text-muted-foreground hover:text-foreground"><span
+              class="w-6 text-md tabular-nums text-muted-foreground">03</span>Proyectos</a>
+          <a href="#experiencia"
+            class="flex items-baseline gap-3 py-1.5 text-sm transition-colors text-muted-foreground hover:text-foreground"><span
+              class="w-6 text-md tabular-nums text-muted-foreground">04</span>Experiencia</a>
+          <a href="#herramientas"
+            class="flex items-baseline gap-3 py-1.5 text-sm transition-colors text-muted-foreground hover:text-foreground"><span
+              class="w-6 text-md tabular-nums text-muted-foreground">05</span>Herramientas</a>
+          <a href="#contacto"
+            class="flex items-baseline gap-3 py-1.5 text-sm transition-colors text-muted-foreground hover:text-foreground"><span
+              class="w-6 text-md tabular-nums text-muted-foreground">06</span>Contacto</a>
+        </nav>
+      </div>
+      <!-- Información de contacto -->
+      <div class="text-sm text-muted-foreground">
+        <p>Abierto a oportunidades en desarrollo web</p>
+        <a href="mailto:kiger22@gmail.com"
+          class="mt-3 inline-block border-b border-border pb-0.5 hover:border-foreground hover:text-foreground transition-colors">kiger22@gmail.com</a>
+      </div>
+    </aside>
+
+    <!-- Header móvil -->
+    <header class="sticky top-0 z-20 border-b border-border bg-background lg:hidden">
+      <div class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-6 pt-5">
+        <span class="font-display text-lg font-semibold">G. Mendoza</span>
+        <a href="mailto:kiger22@gmail.com"
+          class="text-sm text-muted-foreground hover:text-foreground transition-colors">Contacto</a>
+      </div>
+      <nav aria-label="Navegación móvil"
+        class="grid grid-cols-3 gap-x-3 px-6 py-2 text-md sm:flex sm:flex-wrap sm:gap-x-5">
+        <a href="#inicio" aria-current="location"
+          class="inline-flex min-h-11 items-center whitespace-nowrap transition-colors text-foreground">Inicio</a>
+        <a href="#areas"
+          class="inline-flex min-h-11 items-center whitespace-nowrap transition-colors text-muted-foreground hover:text-foreground">Áreas</a>
+        <a href="#proyectos"
+          class="inline-flex min-h-11 items-center whitespace-nowrap transition-colors text-muted-foreground hover:text-foreground">Proyectos</a>
+        <a href="#experiencia"
+          class="inline-flex min-h-11 items-center whitespace-nowrap transition-colors text-muted-foreground hover:text-foreground">Experiencia</a>
+        <a href="#herramientas"
+          class="inline-flex min-h-11 items-center whitespace-nowrap transition-colors text-muted-foreground hover:text-foreground">Herramientas</a>
+        <a href="#contacto"
+          class="inline-flex min-h-11 items-center whitespace-nowrap transition-colors text-muted-foreground hover:text-foreground">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main id="contenido" tabindex="-1" class="lg:ml-72">
+
+      <!-- Contenedor central -->
+      <div class="mx-auto max-w-4xl px-8">
+
+        <!-- Inicio -->
+        <section id="inicio" aria-labelledby="nombre" class="scroll-mt-40 py-16 lg:scroll-mt-8 lg:py-24">
+          <!-- Imagen de perfil -->
+          <img src="/portfolio/assets/6.png" alt="Guillermo Mendoza con chaqueta clara al aire libre" width="144"
+            height="160" class="mb-6 h-40 w-36 rounded-sm object-cover object-[25%_45%] sm:float-right sm:ml-8" />
+          <!-- Presentación -->
+          <p class="text-md font-medium uppercase tracking-[0.16em] text-muted-foreground">
+            Programador web · Full stack con IA
+          </p>
+          <h1 id="nombre" class="mt-6 font-display text-5xl font-semibold leading-[1.08] md:text-5xl xl:text-6xl">
+            Guillermo Mendoza
+          </h1>
+          <!-- Descripción breve -->
+          <p class="mt-8 max-w-xl text-lg leading-relaxed text-foreground/85">
+            Construyo soluciones web claras y funcionales. Uno una base sólida en
+            sistemas y redes, forjada antes de la era de la IA, con las
+            herramientas de desarrollo de hoy.
+          </p>
+          <!-- Llamada a la acción -->
+          <p class="mt-4 max-w-xl leading-relaxed text-muted-foreground">
+            Retomo el desarrollo web con formación reciente y ganas de seguir
+            aprendiendo. Mi trayectoria combina informática, enseñanza y gestión
+            de un negocio.
+          </p>
+          <a href="#contacto"
+            class="mt-10 inline-block border-b border-foreground pb-1 font-medium hover:border-muted-foreground hover:text-muted-foreground transition-colors">Hablemos
+            →</a>
+        </section>
+
+        <!-- Áreas -->
+        <section id="areas" aria-labelledby="titulo-áreas"
+          class="scroll-mt-40 border-t border-border py-16 lg:scroll-mt-8 lg:py-20">
+          <h2 id="titulo-áreas" class="text-sm font-medium uppercase tracking-[0.16em] text-muted-foreground">
+            Áreas
+          </h2>
+
+          <div class="grid gap-2 py-6 md:grid-cols-[3rem_1fr_1.35fr] md:items-baseline md:gap-8">
+            <span class="text-sm text-muted-foreground">01</span>
+            <h3 class="font-display text-xl font-semibold md:text-2xl">
+              Desarrollo web full stack
+            </h3>
+            <p class="leading-relaxed text-muted-foreground">
+              Aplicaciones completas: interfaz, lógica y datos.
+            </p>
+          </div>
+
+          <div class="grid gap-2 py-6 md:grid-cols-[3rem_1fr_1.35fr] md:items-baseline md:gap-8">
+            <span class="text-sm text-muted-foreground">02</span>
+            <h3 class="font-display text-xl font-semibold md:text-2xl">
+              Desarrollo asistido por IA
+            </h3>
+            <p class="leading-relaxed text-muted-foreground">
+              Construir más rápido, con criterio y con control.
+            </p>
+          </div>
+
+          <div class="grid gap-2 py-6 md:grid-cols-[3rem_1fr_1.35fr] md:items-baseline md:gap-8">
+            <span class="text-sm text-muted-foreground">03</span>
+            <h3 class="font-display text-xl font-semibold md:text-2xl">
+              Análisis de sistemas
+            </h3>
+            <p class="leading-relaxed text-muted-foreground">
+              Requisitos y procesos claros antes de escribir código.
+            </p>
+          </div>
+
+          <div class="grid gap-2 py-6 md:grid-cols-[3rem_1fr_1.35fr] md:items-baseline md:gap-8">
+            <span class="text-sm text-muted-foreground">04</span>
+            <h3 class="font-display text-xl font-semibold md:text-2xl">
+              Redes Windows
+            </h3>
+            <p class="leading-relaxed text-muted-foreground">
+              Configuración y mantenimiento de entornos Windows.
+            </p>
+          </div>
+        </section>
+
+        <!-- Proyectos -->
+        <section id="proyectos" aria-labelledby="titulo-proyectos"
+          class="scroll-mt-40 border-t border-border py-16 lg:scroll-mt-8 lg:py-20">
+          <h2 id="titulo-proyectos" class="text-sm font-medium uppercase tracking-[0.16em] text-muted-foreground">
+            Proyectos
+          </h2>
+          <p class="mt-8 max-w-xl leading-relaxed text-muted-foreground">
+            Puedes consultar mis repositorios y trabajos de aprendizaje en GitHub.
+          </p>
+          <a href="https://github.com/Kiger22" target="_blank" rel="noopener noreferrer"
+            class="mt-4 inline-flex min-h-11 items-center border-b border-border font-medium transition-colors hover:border-foreground">Ver
+            repositorios en GitHub ↗</a>
+        </section>
+
+        <!-- Experiencia -->
+        <section id="experiencia" aria-labelledby="titulo-experiencia"
+          class="scroll-mt-40 border-t border-border py-16 lg:scroll-mt-8 lg:py-20">
+          <h2 id="titulo-experiencia" class="text-sm font-medium uppercase tracking-[0.16em] text-muted-foreground">
+            Experiencia
+          </h2>
+          <p class="mt-8 max-w-xl leading-relaxed text-muted-foreground">
+            Mi trayectoria profesional y las responsabilidades que he asumido a lo largo de los años.
+          </p>
+          <div class="mt-8 divide-y divide-border">
+
+            <div class="grid gap-2 py-6 md:grid-cols-[9rem_1fr] md:items-baseline md:gap-8">
+              <span class="text-sm tabular-nums text-muted-foreground">1999</span>
+              <div>
+                <h3 class="font-display text-xl font-semibold">
+                  Colaboración universitaria en informática
+                </h3>
+                <p class="mt-2 max-w-xl leading-relaxed text-muted-foreground">
+                  Universidad Regional Salto, Uruguay. Apoyo al Departamento de
+                  Informática y Estadística, clases de introducción a la
+                  informática y colaboración en la intranet.
+                </p>
+              </div>
+            </div>
+
+            <div class="grid gap-2 py-6 md:grid-cols-[9rem_1fr] md:items-baseline md:gap-8">
+              <span class="text-sm tabular-nums text-muted-foreground">2001 · 2003 — 2005</span>
+              <div>
+                <h3 class="font-display text-xl font-semibold">
+                  Servicios informáticos por cuenta propia
+                </h3>
+                <p class="mt-2 max-w-xl leading-relaxed text-muted-foreground">
+                  Venta, instalación y reparación de equipos; mantenimiento,
+                  redes a pequeña escala y formación en informática básica para
+                  alumnos y docentes.
+                </p>
+              </div>
+            </div>
+
+            <div class="grid gap-2 py-6 md:grid-cols-[9rem_1fr] md:items-baseline md:gap-8">
+              <span class="text-sm tabular-nums text-muted-foreground">Desde 2013</span>
+              <div>
+                <h3 class="font-display text-xl font-semibold">
+                  Propietario y administrador · Braseria Azara
+                </h3>
+                <p class="mt-2 max-w-xl leading-relaxed text-muted-foreground">
+                  Gestión de equipos, presupuestos, proveedores y atención al
+                  cliente en L’Ampolla. Una experiencia que aporta organización y
+                  conocimiento de las necesidades de un negocio.
+                </p>
+              </div>
+            </div>
+
+          </div>
+          <h3 class="mt-12 text-sm font-medium uppercase tracking-[0.16em] text-muted-foreground">
+            Formación y certificaciones
+          </h3>
+          <div class="mt-6 divide-y divide-border">
+
+            <article class="grid gap-2 py-6 md:grid-cols-[9rem_1fr] md:gap-8">
+              <p class="text-sm text-muted-foreground">Desde 2023</p>
+              <div class="min-w-0">
+                <h4 class="font-display text-xl font-semibold">
+                  Formación en desarrollo web full stack · thePower
+                </h4>
+                <p class="mt-2 leading-relaxed text-muted-foreground">
+                  Certificaciones superadas en JavaScript Developer y Backend
+                  Developer: HTML, CSS, JavaScript, Node.js, NoSQL y APIs con
+                  Express.
+                </p>
+              </div>
+            </article>
+
+            <article class="grid gap-2 py-6 md:grid-cols-[9rem_1fr] md:gap-8">
+              <p class="text-sm text-muted-foreground">1998 — 2003</p>
+              <div class="min-w-0">
+                <h4 class="font-display text-xl font-semibold">
+                  Estudios de Analista Programador · ORT / CTC
+                </h4>
+                <p class="mt-2 leading-relaxed text-muted-foreground">
+                  Formación cursada en Salto, Uruguay. Evaluaciones finales
+                  pendientes; sin título oficial.
+                </p>
+              </div>
+            </article>
+
+            <article class="grid gap-2 py-6 md:grid-cols-[9rem_1fr] md:gap-8">
+              <p class="text-sm text-muted-foreground">Formación técnica</p>
+              <div class="min-w-0">
+                <h4 class="font-display text-xl font-semibold">
+                  Administración de redes · Formación Educa
+                </h4>
+                <p class="mt-2 leading-relaxed text-muted-foreground">
+                  Fundamentos de redes y Windows Server 2003.
+                </p>
+              </div>
+            </article>
+            <article class="grid gap-2 py-6 md:grid-cols-[9rem_1fr] md:gap-8">
+              <p class="text-sm text-muted-foreground">Septiembre 2024 - en curso</p>
+              <div class="min-w-0">
+                <h4 class="font-display text-xl font-semibold">
+                  Máster online en Inteligencia Artificial para profesionales de negocio · ThePower
+                </h4>
+                <p class="mt-2 leading-relaxed text-muted-foreground">
+                  Formación online con acceso de por vida mediante lecciones de 15 minutos y encuentros semanales en vivo. Temario: ChatGPT, Claude, Copilot y Gemini, creación de instrucciones, procesos automáticos y agentes. Se otorga Certificado Power IA blockchain y preparación para la Certificación Microsoft AI-901 y AB-730.
+                </p>
+              </div>
+            </article>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- Herramientas -->
+        <section id="herramientas" aria-labelledby="titulo-herramientas"
+          class="scroll-mt-40 border-t border-border py-16 lg:scroll-mt-8 lg:py-20">
+          <h2 id="titulo-herramientas" class="text-sm font-medium uppercase tracking-[0.16em] text-muted-foreground">
+            Herramientas
+          </h2>
+          <div class="mt-8 divide-y divide-border">
+            <div class="grid gap-2 py-5 md:grid-cols-[9rem_1fr] md:items-baseline md:gap-8">
+              <span class="text-sm text-muted-foreground">Interfaz</span>
+              <p class="leading-relaxed">
+                HTML · CSS · JavaScript · TypeScript · React · Angular · Next.js
+              </p>
+            </div>
+            <div class="grid gap-2 py-5 md:grid-cols-[9rem_1fr] md:items-baseline md:gap-8">
+              <span class="text-sm text-muted-foreground">Servidor y datos</span>
+              <p class="leading-relaxed">
+                Node.js · Express · MongoDB · API REST · Python
+              </p>
+            </div>
+            <div class="grid gap-2 py-5 md:grid-cols-[9rem_1fr] md:items-baseline md:gap-8">
+              <span class="text-sm text-muted-foreground">Diseño y versiones</span>
+              <p class="leading-relaxed">Git · Figma</p>
+            </div>
+            <div class="grid gap-2 py-5 md:grid-cols-[9rem_1fr] md:items-baseline md:gap-8">
+              <span class="text-sm text-muted-foreground">Sistemas</span>
+              <p class="leading-relaxed">
+                Windows · Linux · Windows Server · Redes locales
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" aria-labelledby="titulo-contacto"
+          class="scroll-mt-40 border-t border-border py-16 lg:scroll-mt-8 lg:py-20">
+          <h2 id="titulo-contacto" class="text-sm font-medium uppercase tracking-[0.16em] text-muted-foreground">
+            Contacto
+          </h2>
+
+          <a href="mailto:kiger22@gmail.com"
+            aria-label="Enviar correo a kiger22@gmail.com"
+            class="mt-8 block break-all font-display text-2xl font-semibold hover:text-muted-foreground transition-colors md:text-4xl">kiger22@gmail.com</a>
+          <nav aria-label="Perfiles profesionales" class="mt-6 flex flex-wrap gap-x-6">
+            <a href="https://github.com/Kiger22" target="_blank" rel="noopener noreferrer"
+              class="inline-flex min-h-11 items-center border-b border-border hover:border-foreground">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/guillermo-mendoza-costa-46a87744/" target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex min-h-11 items-center border-b border-border hover:border-foreground">LinkedIn ↗</a>
+          </nav>
+          <p class="mt-6 max-w-xl leading-relaxed text-muted-foreground">
+            Cuéntame qué necesitas resolver y te digo si puedo ayudarte.
+          </p>
+        </section>
+      </div>
+
+      <!-- Pie de página -->
+      <footer class="border-t border-border px-6 py-8 text-sm text-muted-foreground">
+        <div class="mx-auto max-w-3xl">© 2026 Guillermo Mendoza</div>
+      </footer>
+
+    </main>
+
+  </div>
+
+</body>
+
+</html>
